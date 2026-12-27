@@ -1,0 +1,30 @@
+/* One-time entrances; all content remains visible when JavaScript is unavailable. */
+#hero-title.is-typing{position:relative}
+.typing-source{display:block;opacity:0}
+.typing-visual{position:absolute;inset:0;display:block;pointer-events:none}
+.typing-caret{display:inline-block;width:3px;height:.78em;margin-inline-start:5px;background:#c29b34;border-radius:3px;vertical-align:-.04em}
+.is-typing .typing-visual .highlight::after{opacity:0}
+.project-card,.proof-result,.service-row,.service-overview,.scope-grid>article{transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
+.button-gold{transition:transform .25s ease,background .25s ease,box-shadow .25s ease}
+.button-gold:focus-visible{box-shadow:0 0 0 5px #ffe37844}
+.platform-logo{transition:transform .25s ease}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .hero-art .report-showcase{transform:perspective(1000px) rotate(-4deg) rotateX(var(--report-rx,0deg)) rotateY(var(--report-ry,0deg));transition:transform .22s ease,box-shadow .3s ease}
+ .hero-art .report-showcase:hover{box-shadow:17px 17px 0 #dce8d4}
+ .project-card:hover .project-cover img{transform:scale(1.025)!important}
+ .project-card .cover-arrow{transition:transform .25s ease,background .25s ease}
+ .project-card:hover .cover-arrow{transform:translate(-3px,-3px)}
+ .proof-result:hover,.service-row:hover,.service-overview:hover,.scope-grid>article:hover{transform:translateY(-3px)}
+ .button-gold:hover{box-shadow:0 9px 24px #b08b242b}
+ a.platform-marquee-item:hover .platform-logo{transform:translateY(-3px)}
+}
+@media(prefers-reduced-motion:reduce){
+ .typing-source{opacity:1}
+ .typing-visual{display:none}
+ .project-card,.proof-result,.service-row,.service-overview,.scope-grid>article,.button-gold,.platform-logo{transition:none}
+}
+
+/* Headline is rendered complete on load; only the gold highlight draws in. */
+@keyframes mg-highlight-in{from{transform:rotate(-1.5deg) scaleX(0)}to{transform:rotate(-1.5deg) scaleX(1)}}
+#hero-title .highlight:after{transform-origin:right center;animation:mg-highlight-in .7s .2s cubic-bezier(.2,.7,.2,1) both}
+@media(prefers-reduced-motion:reduce){#hero-title .highlight:after{animation:none}}

@@ -1,0 +1,63 @@
+# Malek Salah — مالك صلاح
+
+> ميديا باير يدير الإعلانات المدفوعة لمتاجر إلكترونية في السعودية والخليج على Meta وGoogle Ads وTikTok وSnapchat وNoon، ويعمل على تتبع التحويلات (GTM, GA4, Meta Pixel, Conversions API) وتحليل أداء الحملات. التواصل عبر واتساب، والمراجعة الأولى للحساب الإعلاني مجانية.
+
+## الخدمات
+- [إدارة حملات جوجل أدز](https://malekgrowth.com/google-ads-management): البحث والتسوق وPerformance Max وMerchant Center.
+- [إدارة إعلانات ميتا](https://malekgrowth.com/meta-ads-management): فيسبوك وإنستغرام، حملات مبيعات ورسائل.
+- [إدارة إعلانات تيك توك](https://malekgrowth.com/tiktok-ads-management)
+- [إدارة إعلانات سناب شات](https://malekgrowth.com/snapchat-ads-management)
+- [تتبع التحويلات وقياس النتائج](https://malekgrowth.com/conversion-tracking)
+- [مراجعة وتحليل الحملات](https://malekgrowth.com/campaign-audit)
+- [استراتيجية التسويق ورحلة العميل](https://malekgrowth.com/marketing-strategy)
+
+## أدوات مجانية
+- [حاسبة ROAS ونقطة التعادل وميزانية الإعلانات](https://malekgrowth.com/roas-calculator): أداة مجانية تحسب هامش المساهمة وROAS التعادل وأعلى تكلفة طلب وROAS المستهدف والميزانية الشهرية من أرقام المتجر. تعمل في المتصفح ولا تحفظ أي بيانات.
+
+## الأدلة
+- [إعلانات سناب شات للمتاجر: كل الأدلة بالترتيب](https://malekgrowth.com/snapchat-ads): صفحة محور تجمع أدلة سناب شات بالترتيب: التتبع، الميزانية والتكلفة، الإعلان، المشاهير، التوسع والمواسم، مع نماذج ودراسات حالة.
+- [معرض الأعمال](https://malekgrowth.com/portfolio): 39 صورة تقرير أصلية من الحملات ولوحات المتاجر، لكل منها صفحة تشرح الرقم ونوع النتيجة والفترة. النتائج تاريخية وليست وعدًا بنتيجة مماثلة.
+- [دليل قراءة أداء الحملات](https://malekgrowth.com/reading-ad-performance)
+- [الحساب الإعلاني في فيسبوك معطل: خطوات استرجاعه وحمايته](https://malekgrowth.com/meta-ad-account-disabled): كيف تعرف سبب التعطيل من جودة الحساب، ما تصلحه قبل طلب المراجعة، نص طلب مقترح، وكيف تحمي الحساب.
+- [لماذا لا تطابق مبيعات المتجر أرقام المنصات الإعلانية](https://malekgrowth.com/store-sales-vs-ad-platforms)
+- [الجمعة البيضاء للمتاجر: كيف تجهز إعلاناتك وعروضك بدون ما تخسر](https://malekgrowth.com/white-friday)
+- [عروض رمضان 2027 للمتاجر: يوم التأسيس بنص الشهر وأفكار عروض تحافظ على الهامش](https://malekgrowth.com/ramadan-offers)
+- [إعلانات رمضان 2027 للمتاجر: متى تبدأ التجهيز وكيف تقسم الشهر](https://malekgrowth.com/ramadan-ads)
+- [ميديا باير يعني إيه؟ ووش الفرق بينه وبين مدير السوشيال ميديا](https://malekgrowth.com/what-is-media-buyer)
+- [زيادة مبيعات المتجر الإلكتروني: تسع طرق قبل ما ترفع ميزانية الإعلانات](https://malekgrowth.com/increase-store-sales)
+- [تسويق متجر سلة: خطة عملية من التجهيز إلى أول توسّع](https://malekgrowth.com/salla-store-marketing)
+- [صفحة المنتج اللي تبيع: وش لازم يشوف العميل قبل ما يضغط اشتر الآن](https://malekgrowth.com/product-page)
+- [السلة المتروكة: ليش العميل يضيف للسلة ويطلع وكيف ترجعه](https://malekgrowth.com/abandoned-cart)
+- [GA4 للمتاجر الإلكترونية: الإعداد الصحيح والتقارير اللي تفرق في القرار](https://malekgrowth.com/ga4-ecommerce)
+- [Google Tag Manager للمتاجر: متى تحتاجه وكيف ترتب التتبع بدون فوضى](https://malekgrowth.com/google-tag-manager)
+- [ربط بكسل تيك توك بمتجرك: البكسل وEvents API وفحص الأحداث](https://malekgrowth.com/tiktok-pixel)
+- [ربط البكسل بمتجر سلة: سناب وتيك توك وميتا بدون تكرار ولا طلبات ضايعة](https://malekgrowth.com/salla-pixel)
+- [تسويق متجر زد: جهّز البكسلات وأطلق أول حملة صح](https://malekgrowth.com/zid-store-marketing)
+- [إعلانات نون للبائعين في السعودية: كيف تبدأ صح](https://malekgrowth.com/noon-ads)
+- [Conversions API: ليش البكسل وحده ما يكفي وكيف تضبطه بدون تكرار](https://malekgrowth.com/conversions-api)
+- [معدل التحويل في المتجر الإلكتروني: ليش الزوار ما يشترون وكيف ترفعه](https://malekgrowth.com/conversion-rate)
+- [تكلفة الاستحواذ على العميل: الفرق بين CPA وCAC وكيف تعرف إنها مربحة](https://malekgrowth.com/customer-acquisition-cost)
+- [كتابة محتوى إعلاني يبيع: من الهوك إلى الدعوة للشراء](https://malekgrowth.com/ad-copywriting)
+- [الإعلان مع مشاهير سناب: متى يستاهل وكيف تعرف إنه جاب لك مبيعات](https://malekgrowth.com/snapchat-influencers)
+- [ليش ارتفعت تكلفة إعلاناتك فجأة؟ ستة أسباب تفحصها قبل ما توقف الحملة](https://malekgrowth.com/rising-ad-costs)
+- [اختبار A/B للإعلانات: كيف تعرف وش اللي يبيع فعلا](https://malekgrowth.com/ab-testing-ads)
+- [الجمهور المشابه: كيف تلاقي ناس يشبهون أفضل عملائك](https://malekgrowth.com/lookalike-audience)
+- [حملات إعادة الاستهداف: كيف ترجع الزائر اللي شاف منتجك وطلع](https://malekgrowth.com/retargeting-campaigns)
+- [الحملة الإعلانية الناجحة: سبعة عناصر لازم تكون جاهزة قبل ما تصرف ريال](https://malekgrowth.com/successful-ad-campaign)
+- [Google Merchant Center: كيف تظهر منتجات متجرك في نتائج جوجل](https://malekgrowth.com/google-merchant-center)
+- [حملات Performance Max للمتاجر: متى تجيب مبيعات فعلًا وكيف تضبطها](https://malekgrowth.com/performance-max)
+- [إعلانات جوجل ادز في السعودية: خلّ العميل اللي يبحث عنك يلقاك](https://malekgrowth.com/google-ads-saudi)
+- [تكلفة الإعلان الممول على فيسبوك وانستقرام: كم تدفع فعلا لكل طلب؟](https://malekgrowth.com/meta-ads-cost)
+- [إعلانات فيسبوك وانستقرام الممولة للمتاجر: الدليل العملي](https://malekgrowth.com/meta-ads-guide)
+- [حملة إعلانية على تيك توك خطوة بخطوة: من الفكرة إلى أول طلب](https://malekgrowth.com/tiktok-ad-campaign)
+- [إعلانات تيك توك في السعودية: كيف تحوّل المشاهدات إلى طلبات](https://malekgrowth.com/tiktok-ads-saudi)
+- [أسعار إعلانات سناب شات: وش يحدد التكلفة وكيف تعرف إنها مناسبة لمتجرك](https://malekgrowth.com/snapchat-ads-cost)
+- [إعلانات سناب شات في السعودية: كيف تخليها تجيب طلبات مو مشاهدات](https://malekgrowth.com/snapchat-ads-saudi)
+- [ميديا باير مستقل أم وكالة تسويق؟ كيف تختار من يدير إعلانات متجرك](https://malekgrowth.com/media-buyer-vs-agency)
+- [خطة تسويق متجر إلكتروني في السعودية: من أول ريال إلى أول توسّع](https://malekgrowth.com/ecommerce-marketing-plan)
+- [حساب ROAS ونقطة التعادل: متى يكون عائد إعلاناتك ربحًا فعلًا؟](https://malekgrowth.com/roas-break-even)
+- [زيادة ميزانية الإعلانات: كيف توسّع الحملة الرابحة بدون ما يخرب أداؤها](https://malekgrowth.com/scale-ad-budget)
+- [كم ميزانية إعلانات سناب شات لمتجر سعودي جديد](https://malekgrowth.com/snapchat-ads-budget)
+
+## عن مالك
+- [من هو مالك صلاح](https://malekgrowth.com/about)

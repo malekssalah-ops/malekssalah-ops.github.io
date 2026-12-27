@@ -1,0 +1,38 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+
+/assets/*
+  Cache-Control: public, max-age=2592000
+
+/site.bbbbc9cf85.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/brand.c95d57cbe8.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/content.6b2e48b2c2.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/motion.3a809dcc2a.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/case-studies.02e8054c61.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/site.385f661040.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/motion.43dde37331.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/case-studies.4d983e0ef9.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/app.f0ea81edb1.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/brand/malek-profile-500.jpg
+  Access-Control-Allow-Origin: *
