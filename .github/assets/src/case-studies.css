@@ -1,0 +1,115 @@
+/* Case studies — Malek Salah
+   Minimal editorial layer on top of the site's own stylesheets.
+   Colours come from the site tokens in brand.css, so the pages stay identical
+   to the rest of the site. To use other brand values, change only these four. */
+:root{
+  --cs-ivory:var(--bg,#fdfdfb);
+  --cs-ink:var(--text,#093b2b);
+  --cs-muted:var(--muted,#53665c);
+  --cs-accent:var(--gold,#ffe378);
+  --cs-line:var(--line,#173d2920);
+}
+
+/* ---------- Draft preview banner (never in published output) ---------- */
+.cs-draft-banner{position:sticky;top:0;z-index:80;background:var(--cs-accent);color:var(--cs-ink);font-size:14px;font-weight:700;text-align:center;padding:8px 16px}
+
+.cs-pending{color:var(--cs-muted);font-weight:500;font-size:14px}
+
+/* ---------- Page head ---------- */
+.cs-head{padding-block:64px 48px;border-bottom:1px solid var(--cs-line)}
+.cs-head .breadcrumb{display:flex;margin-bottom:24px}
+.cs-head h1{font-size:59px;line-height:1.35;max-width:16ch;color:var(--cs-ink)}
+.cs-lead{font-size:18px;line-height:1.9;color:var(--cs-muted);max-width:60ch;margin-top:16px}
+.cs-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:48px;border-top:1px solid var(--cs-line)}
+.cs-facts>div{padding:16px 0 0;padding-inline-end:24px}
+.cs-facts dt{font-size:12px;color:var(--cs-muted);font-weight:700}
+.cs-facts dd{font-size:16px;color:var(--cs-ink);margin-top:4px;line-height:1.7}
+
+/* ---------- KPI row: large numbers, hairlines, no cards ---------- */
+.cs-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--cs-line)}
+.cs-kpi{padding:48px 0;padding-inline-end:32px}
+.cs-kpi+.cs-kpi{border-inline-start:1px solid var(--cs-line);padding-inline-start:32px}
+.cs-kpi strong{display:block;font-size:46px;line-height:1.2;color:var(--cs-ink);font-weight:900;font-variant-numeric:tabular-nums;unicode-bidi:plaintext;text-align:right}
+.cs-kpi span{display:block;font-size:16px;color:var(--cs-ink);margin-top:8px;font-weight:700}
+.cs-kpi small{display:flex;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--cs-muted);margin-top:8px;line-height:1.7}
+.cs-kpi small .cs-scope,.cs-scope{display:inline-block;margin:0;font-size:12px;font-weight:500;color:var(--cs-muted);border:1px solid var(--cs-line);border-radius:8px;padding:0 8px}
+
+/* ---------- Editorial sections: label column + content column ---------- */
+.cs-section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:48px;padding-block:64px;border-bottom:1px solid var(--cs-line)}
+.cs-section>h2{font-size:24px;line-height:1.5;color:var(--cs-ink);position:sticky;top:112px;align-self:start}
+.cs-section>h2 small{display:block;font-size:12px;color:var(--cs-muted);font-weight:700;letter-spacing:.4px;margin-bottom:4px}
+.cs-body p{font-size:18px;line-height:2;color:var(--cs-ink);max-width:62ch}
+.cs-body p+p{margin-top:16px}
+.cs-list{list-style:none;padding:0;margin:0;counter-reset:cs}
+.cs-list li{counter-increment:cs;display:grid;grid-template-columns:40px 1fr;gap:16px;padding-block:16px;border-top:1px solid var(--cs-line);font-size:18px;line-height:1.9;color:var(--cs-ink)}
+.cs-list li:first-child{border-top:0;padding-top:0}
+.cs-list li::before{content:counter(cs,decimal-leading-zero);font-size:14px;font-weight:700;color:var(--cs-muted);font-variant-numeric:tabular-nums;padding-top:4px}
+
+/* Full results table */
+.cs-table{width:100%;border-collapse:collapse;font-size:16px}
+.cs-table th{font-size:12px;color:var(--cs-muted);text-align:start;font-weight:700;padding:0 0 12px;border-bottom:1px solid var(--cs-line)}
+.cs-table td{padding:16px 0;border-bottom:1px solid var(--cs-line);color:var(--cs-ink);vertical-align:top;line-height:1.7}
+.cs-table td:first-child{font-weight:900;font-variant-numeric:tabular-nums;white-space:nowrap;unicode-bidi:plaintext;text-align:right;padding-left:24px}
+.cs-table td:last-child{font-size:12px;color:var(--cs-muted)}
+.cs-note{font-size:14px;line-height:1.9;color:var(--cs-muted);margin-top:16px}
+
+/* Evidence */
+.cs-evidence{display:grid;gap:32px}
+.cs-evidence figure{margin:0}
+.cs-ev-link{display:block;border:1px solid var(--cs-line);border-radius:14px;background:#fff;cursor:zoom-in;overflow:hidden}
+.cs-ev-link:focus-visible{outline:2px solid var(--cs-ink);outline-offset:4px}
+.cs-evidence img{display:block;width:100%;height:auto}
+.cs-evidence figcaption{font-size:14px;line-height:1.8;color:var(--cs-muted);margin-top:12px}
+
+/* Contribution + context note */
+.cs-statement{margin-top:32px;padding:24px;border:1px solid var(--cs-line);border-radius:14px;font-size:14px;line-height:1.9;color:var(--cs-muted)}
+
+/* Pager */
+.cs-pager{display:flex;justify-content:space-between;gap:24px;padding-block:48px}
+.cs-pager a{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:700;color:var(--cs-ink)}
+
+/* ---------- Index page ---------- */
+.cs-filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px}
+.cs-filter{min-height:44px;padding:0 16px;border:1px solid var(--cs-line);border-radius:999px;background:transparent;color:var(--cs-ink);font:700 14px/1 inherit;cursor:pointer}
+.cs-filter[aria-pressed=true]{background:var(--cs-ink);color:var(--cs-ivory);border-color:var(--cs-ink)}
+.cs-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px}
+.cs-card{border-top:1px solid var(--cs-line)}
+.cs-card a{display:flex;flex-direction:column;gap:12px;padding-block:32px 40px;color:var(--cs-ink);height:100%}
+.cs-card .cs-card-meta{font-size:12px;font-weight:700;color:var(--cs-muted);display:flex;flex-wrap:wrap;gap:8px}
+.cs-card h3{font-size:24px;line-height:1.5}
+.cs-card strong{font-size:46px;line-height:1.1;font-weight:900;font-variant-numeric:tabular-nums;unicode-bidi:plaintext;text-align:right}
+.cs-card .cs-card-kpi{font-size:14px;color:var(--cs-muted)}
+.cs-card .cs-card-more{margin-top:auto;font-size:14px;font-weight:700}
+.cs-card a:hover h3{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+.cs-card[hidden]{display:none}
+.cs-count{font-size:14px;color:var(--cs-muted);margin-top:16px}
+
+/* ---------- Home strip ---------- */
+.cs-home{padding-block:96px;border-top:1px solid var(--cs-line)}
+.cs-home .section-heading{margin-bottom:16px}
+
+/* ---------- Responsive ---------- */
+@media(max-width:1100px){
+  .cs-head h1{font-size:46px}
+  .cs-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cs-section{grid-template-columns:1fr;gap:24px}
+  .cs-section>h2{position:static}
+}
+@media(max-width:820px){
+  .cs-facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cs-kpis{grid-template-columns:1fr}
+  .cs-kpi,.cs-kpi+.cs-kpi{padding:32px 0;border-inline-start:0;border-top:1px solid var(--cs-line)}
+  .cs-kpi:first-child{border-top:0}
+}
+@media(max-width:600px){
+  .cs-head{padding-block:40px 32px}
+  .cs-head h1{font-size:34px}
+  .cs-lead,.cs-body p,.cs-list li{font-size:16px}
+  .cs-kpi strong,.cs-card strong{font-size:40px}
+  .cs-section{padding-block:48px}
+  .cs-grid{grid-template-columns:1fr}
+  .cs-home{padding-block:64px}
+  .cs-table{font-size:14px}
+  .cs-table td:first-child{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){.cs-card a,.cs-filter{transition:none}}
