@@ -53,18 +53,38 @@ for (const file of files) {
 }
 for (const [file, target] of aliases) check(routes.has(target), file + ': missing destination ' + target);
 let refs = 0;
+const live = files.has('CNAME');
+const sectionIds = new Map();
+const sections = [];
+let images = 0;
 for (const [route, file] of [...routes, ['/404.html', '404.html']]) {
-  for (const [, attr, value] of read(file).matchAll(/\s(href|src|poster|srcset)="([^"]+)"/gi)) {
+  const html = read(file);
+  const ids = Array.from(html.matchAll(/\sid="([^"]+)"/g), m => m[1]);
+  sectionIds.set(route, new Set(ids));
+  check(ids.length === sectionIds.get(route).size, file + ': duplicate IDs');
+  check(html.match(/<h1\b/gi)?.length === 1, file + ': expected one H1');
+  check(html.includes('<script type="text/plain" data-preview-gtm>') === !live, file + ': check analytics mode');
+  check(html.includes('<noscript><iframe src="https://www.googletagmanager.com/') === live, file + ': check analytics fallback');
+  for (const [image] of html.matchAll(/<img\b[^>]*>/gi)) {
+    images++;
+    check(/\salt="/i.test(image), file + ': missing image alt attribute');
+  }
+  for (const [, attr, value] of html.matchAll(/\s(href|src|poster|srcset)="([^"]+)"/gi)) {
     const urls = attr === 'srcset' ? value.split(',').map(v => v.trim().split(/\s+/)[0]) : [value];
     for (const ref of urls) {
       const url = new URL(ref, host + route);
       if (url.origin !== host) continue;
       const path = decodeURIComponent(url.pathname);
+      if (url.hash && attr === 'href') sections.push([file, path, decodeURIComponent(url.hash.slice(1))]);
       check(files.has(path.slice(1)) || files.has(path.slice(1) + '.html') || routes.has(path), file + ': missing ' + path);
       refs++;
     }
   }
 }
+for (const [file, path, id] of sections) {
+  check(sectionIds.get(path)?.has(id), file + ': missing section ' + path + '#' + id);
+}
+console.log(sections.length, 'section links,', images, 'image tags,', live ? 'production' : 'preview');
 console.log(refs, 'local references,', aliases.size, 'legacy aliases');
 for (const url of pages.keys()) check(routes.has(new URL(url).pathname), 'Unmapped URL ' + url);
 for (const url of videos.keys()) check(pages.has(url), 'Video page absent from main sitemap ' + url);
@@ -114,10 +134,15 @@ for (const file of assets) {
   const fingerprint = createHash('sha256').update(read(file).replace(/\r\n/g, '\n')).digest('hex').slice(0, 10);
   check(file.includes('.' + fingerprint + '.'), file + ': incorrect fingerprint');
 }
-if (!files.has('CNAME')) {
+if (!live) {
   check(read('robots.txt').trim().replaceAll('\r','') === 'User-agent: *\nDisallow: /', 'Keep the public preview blocked in robots.txt');
 } else {
-  check(!/Disallow:\s*\/\s*$/m.test(read('robots.txt').split(/User-agent:/i).find(x => x.trim().startsWith('*')) || ''), 'Review domain indexing');
+  check(read('CNAME').trim() === new URL(host).hostname, 'Unexpected production domain');
+  const rules = read('robots.txt').replaceAll('\r','');
+  check(/^User-agent: \*\nAllow: \/\n\n/.test(rules), 'Review domain indexing');
+  for (const file of ['sitemap.xml','sitemap-videos.xml']) {
+    check(rules.split('\n').includes('Sitemap: ' + host + '/' + file), 'Missing sitemap ' + file);
+  }
 }
 console.log(routes.size, 'routes,', pages.size, 'sitemap URLs,', videoCount, 'videos,', assets.size, 'CSS/JS assets');
 if (errors.length) {
