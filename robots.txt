@@ -1,2 +1,11 @@
 User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
 Disallow: /
+
+Sitemap: https://malekgrowth.com/sitemap.xml
+Sitemap: https://malekgrowth.com/sitemap-videos.xml
