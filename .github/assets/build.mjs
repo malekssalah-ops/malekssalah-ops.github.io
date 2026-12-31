@@ -3,7 +3,7 @@
 import {createHash} from 'node:crypto';
 import {existsSync, readFileSync, readdirSync, writeFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
-import {transformSync} from 'esbuild';
+import {buildSync, transformSync} from 'esbuild';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const lf = text => text.replace(/\r\n/g, '\n');
@@ -20,14 +20,21 @@ function collect(dir = '') {
 collect();
 const original = new Map(pages);
 
-for (const file of ['app.css', 'site.js', 'motion.js', 'case-studies.css', 'case-studies.js']) {
+for (const file of ['app.css', 'site.js', 'motion.js', 'case-studies.css', 'case-studies.js', 'home.css', 'home.js', 'result-scene.js']) {
   const [, name, ext] = file.match(/^(.+)\.(css|js)$/);
   const source = lf(readFileSync(new URL('src/' + file, import.meta.url), 'utf8'));
   // No target: syntax is never lowered or upgraded. Classic scripts keep their top-level names.
-  const {code, warnings} = transformSync(source, {
-    loader: ext, minify: true, charset: 'utf8', legalComments: 'none',
+  const options = {minify: true, charset: 'utf8', legalComments: 'none',
     supported: {'inset-property': false},
-  });
+  };
+  // The scene imports three.js, so it is bundled; the banner keeps the library's licence notice.
+  let code, warnings;
+  if (file === 'result-scene.js') {
+    const result = buildSync({...options, entryPoints: [fileURLToPath(new URL('src/' + file, import.meta.url))], bundle: true, format: 'iife', write: false,
+      banner: {js: '/*! three.js 0.170.0 | MIT | https://threejs.org/license */'}});
+    code = result.outputFiles[0].text;
+    warnings = result.warnings;
+  } else ({code, warnings} = transformSync(source, {...options, loader: ext}));
   problems.push(...warnings.map(w => `${file}: ${w.text}`));
   const output = `${name}.${createHash('sha256').update(code).digest('hex').slice(0, 10)}.${ext}`;
   // Older fingerprinted files stay so cached pages keep working.
