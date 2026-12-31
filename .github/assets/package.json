@@ -3,6 +3,12 @@
   "private": true,
   "description": "Minifies src/ into the fingerprinted CSS and JS in the repository root.",
   "type": "module",
-  "scripts": { "build": "node build.mjs", "check": "node build.mjs --check" },
-  "devDependencies": { "esbuild": "0.28.2" }
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node build.mjs --check"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.170.0"
+  }
 }
